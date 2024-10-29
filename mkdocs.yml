@@ -69,7 +69,6 @@ extra_javascript:
 
 plugins:
   - search
-  - print-site
 
 extra:
   social:
