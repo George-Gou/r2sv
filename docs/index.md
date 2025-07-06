@@ -1,6 +1,6 @@
 # 前言 {#welcome}
 
-本项目由 [Codingbully](https://www.jianinggou.top) 于 2024 年 10 月 23 日发起，目的是一个月内让国考成绩达到 120 以上。
+本项目由 [Codingbully](https://www.jianinggou.top) 于 2025 年 7 月 6 日发起，目的是5个月内让一个人的思想达到公务员的要求，并通过公务员考试。
 
 ## 阅读指南 {#guidelines}
 
