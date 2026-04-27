@@ -1,9 +1,9 @@
 site_name: The Road to civil servants
 site_description: 通往公务员之路
 site_author: Gravpher@163.com
-site_url: https://r2civilservants.goujianing.com/
-repo_name: George-Gou/r2civil_servants
-repo_url: https://github.com/George-Gou/r2me
+site_url: https://r2sv.jianinggou.top/
+repo_name: jianinggou.top
+repo_url: https://r2sv.jianinggou.top/
 copyright: Brought to you by <a href="https://goujianing.ml/">Gravpher</a>. Available freely under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 license</a>.
 
 theme:
@@ -29,7 +29,10 @@ theme:
     repo: octicons/mark-github-16
   features:
     - navigation.top
-
+    - navigation.expand
+    - navigation.path
+    - content.tabs.link
+    - navigation.tags
 markdown_extensions:
   - admonition
   - attr_list
@@ -69,11 +72,14 @@ extra_javascript:
 
 plugins:
   - search
+  - tags
+    tags_file:tags.md
 
 extra:
   social:
     - icon: octicons/globe-16
       link: https://jianinggou.top/
+      tag_url: "../../blog/category/"
 
 extra_javascript:
   - js/katex.js
@@ -84,14 +90,19 @@ extra_css:
   - css/katex.css
   - css/custom.css
   - https://cdn.jsdelivr.net/npm/katex@0.13.11/dist/katex.min.css
+  - assets/css/custom_attributes.css
 
 google_analytics:
   - 'UA-160637954-1'
   - 'auto'
 
-#plugins:
-   # - with-pdf:
-#plugins:
+plugins:
+    - with-pdf:
+
+plugins:
+  - search
+  - tags
+
   #  - with-pdf:
         #author: WHO
         #copyright: ANY TEXT
@@ -130,28 +141,5 @@ google_analytics:
         #show_anchors: true
         #verbose: true
   
-nav:
-  - 前言: index.md
-  - I 什么是国考？:
-      - 1 概述: Ch01/index.md
-      - 2 怎么学习: Ch01/How_to_learn.md
-  
-  - II 行测 :
-      - 1 概述: Ch02/index.md   
-      - 2 判断推理: Ch02/Judgment_reasoning.md
-      - 3 资料分析: Ch02/data_analyse.md
-      - 4 数量关系: Ch02/math.md
-      - 5 常识: Ch02/normal_knowledge.md
-
-  - III 申论:
-      - 1 概述: Ch03/index.md
-      - 2 总结归纳题: Ch03/Summarizing.md     
-      - 3 公文写作: Ch03/Document_Writing.md     
-      - 4 大作文: Ch03/big_essay.md      
-
-  - IV 面试:
-      - 1 概述: Ch04/index.md
-      - 2 面试常见题: Ch04/interview.md     
-
  
       
