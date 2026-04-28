@@ -12,6 +12,21 @@
         content: string(chapter);
     }
     @top-right {
-        content: 'goujianing.ml';
+        content: 'jianinggou.top';
     }
+}
+
+.md-tag-inline {
+    background-color: var(--md-primary-fg-color--transparent);
+    color: var(--md-primary-fg-color);
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 0.8em;
+    font-weight: 700;
+    margin: 0 2px;
+    text-decoration: none;
+}
+.md-tag-inline:hover {
+    background-color: var(--md-primary-fg-color);
+    color: white;
 }
