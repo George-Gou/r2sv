@@ -91,4 +91,11 @@ $color-codes: red, darkred, orangered, green, limegreen;
   .footnote hr {
     margin-top: 0.2em;
   }
+  .my-tag {
+    background: #eeeeee;
+    padding: 2px 5px;
+    border-radius: 3px;
+    cursor: pointer;
+    color: #009485;
+}
 }
